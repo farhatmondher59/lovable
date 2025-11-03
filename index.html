@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mondher Farhat | Frontend Developer</title>
+    <style>
+      /* ----- Base Styling ----- */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f9fafb;
+        color: #1a1a1a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        text-align: center;
+        overflow: hidden;
+      }
+
+      /* ----- Gradient Glow Effect ----- */
+      .background-glow {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at center,
+          hsl(217 91% 60% / 0.1),
+          transparent 50%
+        );
+        z-index: 0;
+      }
+
+      /* ----- Hero Section ----- */
+      main {
+        position: relative;
+        z-index: 1;
+        padding: 2rem;
+        max-width: 800px;
+        animation: fadeIn 1s ease-in-out;
+      }
+
+      h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        color: #111827;
+      }
+
+      p {
+        font-size: 1.2rem;
+        color: #4b5563;
+        margin-bottom: 2.5rem;
+      }
+
+      /* ----- Button ----- */
+      button {
+        background-color: #2563eb;
+        color: white;
+        border: none;
+        padding: 0.9rem 2.2rem;
+        border-radius: 8px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      button:hover {
+        background-color: #1e40af;
+        transform: scale(1.05);
+      }
+
+      /* ----- Animation ----- */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="background-glow"></div>
+
+    <main>
+      <section>
+        <h1>Mondher Farhat</h1>
+        <p>
+          Frontend Developer passionate about building clean, interactive, and
+          user-friendly web experiences.
+        </p>
+        <button onclick="scrollToProjects()">View My Projects</button>
+      </section>
+    </main>
+
+    <script>
+      function scrollToProjects() {
+        console.log("Scrolling to projects");
+      }
+    </script>
+  </body>
+</html>
